@@ -19,7 +19,9 @@
 //   SHOW TABLES
 //   DESCRIBE t
 // cond: сравнения (=, !=, <>, <, <=, >, >=), IS [NOT] NULL, AND, OR, скобки.
-class Parser {
+class Parser
+{
 public:
-    std::unique_ptr<Command> parse(const std::string& query) const;
+    std::unique_ptr<Command> parse(const std::string &query) const;
 };
+// метод рекурсивного спуска - видим селект, вызываем одну функцию, из неё другие
